@@ -2,9 +2,7 @@
 
 Turns a video of you talking into a colourful picture reel, 1080 × 1920, ready to post. You talk, and each idea gets its own pastel set: you're cut out of your room, a real photo or object appears for the thing you just said, and the big word lands as you say it. Silences are cut, and quiet sound effects are added.
 
-<a href="examples/demo.mp4"><img src="examples/demo.gif" width="270" alt="A reel made with this skill. A person talks on bright pastel sets, and a camera, a gift, balloons, a treasure chest and a watering can appear as they are mentioned."></a>
-
-[Watch it with sound](examples/demo.mp4) (15 seconds).
+https://github.com/user-attachments/assets/f5a3f16e-d684-4377-b36c-d6f3f86183c1
 
 It's a skill for [Claude Code](https://claude.com/claude-code). Claude plans the scenes, finds the pictures and shows you both. It builds the video once you say yes.
 
