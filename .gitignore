@@ -7,3 +7,4 @@ engine/public/
 *.mp4
 *.mov
 *.wav
+!examples/demo.mp4
