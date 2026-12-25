@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+# your videos, words and pictures stay on your computer
+engine/public/
+*.mp4
+*.mov
+*.wav

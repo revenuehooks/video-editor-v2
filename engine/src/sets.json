@@ -1,0 +1,9 @@
+{
+  "pink":    {"wall": "#F3B6B5", "arches": ["#F4C0BC", "#F3B6B5", "#EFA6A8", "#E9989E"], "ink": "#6E1F35", "shade": "#FFF3DB", "strike": "#EBAF3F", "ring": "#4C9AA1", "disc": "#EBAF3F"},
+  "teal":    {"wall": "#8CC5C2", "arches": ["#74B5B5", "#5FA7AA", "#4C9AA1", "#3F8890"], "ink": "#FFF3DB", "shade": "#6E1F35", "strike": "#CF5340", "ring": "#6E1F35", "disc": "#F3B6B5"},
+  "mustard": {"wall": "#F8DC93", "arches": ["#F4CB6B", "#F0BD52", "#EBAF3F", "#E3A232"], "ink": "#6E1F35", "shade": "#FFF3DB", "strike": "#C8322F", "ring": "#6E1F35", "disc": "#8CC5C2"},
+  "coral":   {"wall": "#CF5340", "arches": ["#D8604B", "#DF6E57", "#E57C63"], "ink": "#FFF3DB", "shade": "#6E1F35", "strike": "#EBAF3F", "ring": "#6E1F35", "disc": "#F8DC93"},
+  "rose":    {"wall": "#F8D3C5", "arches": ["#F6C6BC", "#F3B6B5", "#EFA6A8", "#E58E94"], "ink": "#6E1F35", "shade": "#FFF3DB", "strike": "#EBAF3F", "ring": "#CF5340", "disc": "#8CC5C2"},
+  "mint":    {"wall": "#CFE3D0", "arches": ["#BFDAC4", "#AFD0B8", "#9DC4AB", "#8AB79C"], "ink": "#6E1F35", "shade": "#FFF3DB", "strike": "#CF5340", "ring": "#CF5340", "disc": "#F3B6B5"},
+  "wine":    {"wall": "#5C1A2D", "arches": ["#6E1F35", "#7E2A41", "#8E364D"], "ink": "#F8DC93", "shade": "#3A0F1B", "strike": "#4C9AA1", "ring": "#F8DC93", "disc": "#E58E94"}
+}

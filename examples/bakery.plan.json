@@ -1,0 +1,9 @@
+{
+  "scenes": [
+    {"say": "most bakeries sell *bread*", "kind": "speaker", "set": "pink"},
+    {"say": "we sell *mornings*", "kind": "photo", "photo": "alarm-clock", "set": "mustard"},
+    {"say": "(so) no more *queues*", "kind": "photo", "photo": "traffic-cone", "set": "teal", "action": "strike"},
+    {"say": "just call | the night before", "kind": "photo", "photo": "red-phone", "set": "rose"},
+    {"say": "and it is *ready*", "kind": "speaker", "set": "pink"}
+  ]
+}
